@@ -12,7 +12,7 @@ reqwest = { version = "0.12", default-features = false, features = ["json", "rus
 roxmltree = "0.20"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-sqlx = { version = "0.8", default-features = false, features = ["json", "macros", "postgres", "runtime-tokio", "tls-rustls-ring", "uuid"] }
+sqlx = { version = "0.9", default-features = false, features = ["json", "macros", "postgres", "runtime-tokio", "tls-rustls-ring", "uuid"] }
 thiserror = "2"
 time = "0.3"
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal", "sync", "time"] }
