@@ -19,7 +19,7 @@ jobs:
       BETTER_AUTH_SECRET: ci-only-not-a-real-secret-000000000000
       BETTER_AUTH_URL: http://localhost:3000
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v4
         with:
           package_json_file: client/package.json
@@ -38,7 +38,7 @@ jobs:
     env:
       SQLX_OFFLINE: "true"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: cargo test --locked
         working-directory: server
 
@@ -46,7 +46,7 @@ jobs:
   compose:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: docker compose up -d --build --wait
       - run: curl --fail --retry 20 --retry-delay 2 --retry-all-errors http://localhost:3000/auth > /dev/null
       - if: failure()

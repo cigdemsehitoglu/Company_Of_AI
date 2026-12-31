@@ -17,7 +17,7 @@ jobs:
     if: github.repository == 'ronitrai27/Company_Of_AI' # not in forks
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main # the newest README, also when this run had to wait
       - name: Add new faces
